@@ -1,4 +1,4 @@
-README - XMR Miner (Mahoraga-style)
+README - XMR Miner
 Description
 Ce script Python est un mineur XMR (Monero) semi-automatique.
 
